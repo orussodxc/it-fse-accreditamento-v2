@@ -1,7 +1,7 @@
 {
    "appVendor":"dxc",
    "appID":"sinfonia-vaccini",
-   "appVersion":"2.0",
+   "appVersion":"1.0.0-SNAPSHOT",
    "results":[
       {
          "id":20,
